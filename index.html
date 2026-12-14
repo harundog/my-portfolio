@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>개인 포트폴리오 & 쇼케이스</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Portfolio.dev</div>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="theme-toggle" class="theme-toggle" aria-label="테마 전환">🌙 Dark</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>안녕하세요, <br>개발자 홍길동입니다.</h1>
+      <p>모던하고 직관적인 웹 경험을 만드는 것을 즐기며, 사용자 중심의 클린 코드를 지향합니다.</p>
+      <div class="cta-buttons">
+        <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+        <a href="#contact" class="btn btn-outline">연락하기</a>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About Me</h2>
+      <p>웹 기술의 본질에 집중하며 지속 가능한 아키텍처와 최적의 사용자 경험을 고민합니다. 새로운 기술을 학습하고 적용하는 것을 좋아합니다.</p>
+      <div class="skills-grid">
+        <span class="skill-tag">JavaScript (ES6+)</span>
+        <span class="skill-tag">TypeScript</span>
+        <span class="skill-tag">React / Next.js</span>
+        <span class="skill-tag">HTML5 / CSS3</span>
+        <span class="skill-tag">Node.js</span>
+        <span class="skill-tag">Git & GitHub</span>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2>Projects Showcase</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div>
+            <h3>E-Commerce 플랫폼</h3>
+            <p>React와 TypeScript를 활용한 반응형 쇼핑몰 웹 서비스. 장바구니, 상품 필터링, 결제 모의 연동 구현.</p>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank">Live Demo</a>
+            <a href="#" target="_blank">GitHub</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div>
+            <h3>실시간 대시보드</h3>
+            <p>Chart.js와 WebSocket을 이용해 실시간 데이터를 시각화하는 관리자 대시보드 애플리케이션.</p>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank">Live Demo</a>
+            <a href="#" target="_blank">GitHub</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div>
+            <h3>개발자 블로그 플랫폼</h3>
+            <p>Markdown 기반 글 작성 및 다크모드가 기본 지원되는 빠르고 미니멀한 블로그 서비스.</p>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank">Live Demo</a>
+            <a href="#" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p style="color: var(--text-muted); margin-bottom: 1rem;">프로젝트 협업이나 문의사항이 있으신가요? 언제든 연락주세요!</p>
+      <div class="cta-buttons">
+        <a href="mailto:example@email.com" class="btn btn-primary">이메일 보내기</a>
+        <a href="https://github.com" target="_blank" class="btn btn-outline">GitHub 방문하기</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Portfolio.dev. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
